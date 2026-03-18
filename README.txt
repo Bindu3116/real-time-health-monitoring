@@ -1,13 +1,4 @@
 Project: Cardiovascular Disease Prediction
-Group Name: Foxtrot
-Date: April 28, 2025
-Group Members:
-- Akanksha Ojha
-- Bindu Chandra Shekhar Reddy
-- Pravallika Dharmavarapu
-- Prudhvi Kodali
-- Roopal Dixit
-
 
 Overview
 --------
